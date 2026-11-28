@@ -1,0 +1,64 @@
+== R(5,13) >= 241: X(79,3,{0}), g = 3
+  240 vertices, symmetric, zero diagonal, regular of degree [79], 9480 edges
+  3 generators: each is a permutation that maps the adjacency matrix to itself (checked)
+  orbit of vertex 0 under the checked generators: all 240 vertices, so vertex-transitive
+  Stab(0) has 2054 elements; n * |Stab(0)| = 492960 = group order (q(q^2-1) for q = 79)
+ fact: N0 has no 4-clique, so no K5  (|N0| = 79)
+  [PASS] N0 has no 4-clique, so no K5; level 3 (Stab(0) and Stab(0,r) orbits): NONE (1 tasks, 0 nodes, 0.1 s)
+  [PASS] N0 has no 4-clique, so no K5; level 2 (Stab(0) orbits): NONE (1 tasks, 23 nodes, 0.1 s)
+  [PASS] N0 has no 4-clique, so no K5; level 1 (N0/M0, no further symmetry): NONE (1 tasks, 343 nodes, 0.0 s)
+  [PASS] N0 has no 4-clique, so no K5; level 0 (whole graph, no symmetry): NONE (1 tasks, 20899 nodes, 0.0 s)
+ fact: M0 has no independent 12-set, so no independent 13-set  (|M0| = 160)
+  [PASS] M0 has no independent 12-set, so no independent 13-set; level 3 (Stab(0) and Stab(0,r) orbits): NONE (10 tasks, 809 nodes, 0.1 s)
+  [PASS] M0 has no independent 12-set, so no independent 13-set; level 2 (Stab(0) orbits): NONE (4 tasks, 9969 nodes, 0.1 s)
+  [PASS] M0 has no independent 12-set, so no independent 13-set; level 1 (N0/M0, no further symmetry): NONE (1 tasks, 173285 nodes, 0.3 s)
+  [PASS] M0 has no independent 12-set, so no independent 13-set; level 0 (whole graph, no symmetry): NONE (1 tasks, 4707638 nodes, 6.8 s)
+ fact: planted positive: N0 has a 3-clique (K4 exists)  (|N0| = 79)
+  [PASS] planted positive: N0 has a 3-clique (K4 exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (1 tasks, 0 nodes, 0.0 s); witness [1, 15, 205] checked pair by pair
+  [PASS] planted positive: N0 has a 3-clique (K4 exists); level 2 (Stab(0) orbits): FOUND (1 tasks, 1 nodes, 0.1 s); witness [1, 15, 79] checked pair by pair
+  [PASS] planted positive: N0 has a 3-clique (K4 exists); level 1 (N0/M0, no further symmetry): FOUND (1 tasks, 2 nodes, 0.0 s); witness [1, 15, 79] checked pair by pair
+  [PASS] planted positive: N0 has a 3-clique (K4 exists); level 0 (whole graph, no symmetry): FOUND (1 tasks, 3 nodes, 0.0 s); witness [0, 1, 22, 237] checked pair by pair
+ fact: planted positive: M0 has an independent 11-set (independent 12-set exists)  (|M0| = 160)
+  [PASS] planted positive: M0 has an independent 11-set (independent 12-set exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (10 tasks, 646 nodes, 0.3 s); witness [2, 4, 7, 9, 44, 49, 51, 141, 146, 151, 159] checked pair by pair
+  [PASS] planted positive: M0 has an independent 11-set (independent 12-set exists); level 2 (Stab(0) orbits): FOUND (4 tasks, 2491 nodes, 0.0 s); witness [2, 4, 6, 9, 13, 32, 72, 174, 231, 233, 239] checked pair by pair
+  [PASS] planted positive: M0 has an independent 11-set (independent 12-set exists); level 1 (N0/M0, no further symmetry): FOUND (1 tasks, 11778 nodes, 0.1 s); witness [2, 4, 6, 9, 49, 51, 53, 143, 147, 151, 159] checked pair by pair
+  [PASS] planted positive: M0 has an independent 11-set (independent 12-set exists); level 0 (whole graph, no symmetry): FOUND (1 tasks, 24 nodes, 0.0 s); witness [0, 2, 4, 6, 9, 13, 32, 72, 174, 231, 233, 239] checked pair by pair
+== R(7,20) >= 949: X(157,6,{0,1,2,4}), g = 5
+  948 vertices, symmetric, zero diagonal, regular of degree [628], 297672 edges
+  4 generators: each is a permutation that maps the adjacency matrix to itself (checked)
+  orbit of vertex 0 under the checked generators: all 948 vertices, so vertex-transitive
+  Stab(0) has 4082 elements; n * |Stab(0)| = 3869736 = group order (q(q^2-1) for q = 157)
+ fact: M0 has no independent 6-set, so no independent 7-set  (|M0| = 319)
+  [PASS] M0 has no independent 6-set, so no independent 7-set; level 3 (Stab(0) and Stab(0,r) orbits): NONE (19 tasks, 78 nodes, 0.2 s)
+  [PASS] M0 has no independent 6-set, so no independent 7-set; level 2 (Stab(0) orbits): NONE (7 tasks, 813 nodes, 0.2 s)
+  [PASS] M0 has no independent 6-set, so no independent 7-set; level 1 (N0/M0, no further symmetry): NONE (1 tasks, 48935 nodes, 0.1 s)
+ fact: N0 has no 19-clique, so no 20-clique  (|N0| = 628)
+  [PASS] N0 has no 19-clique, so no 20-clique; level 3 (Stab(0) and Stab(0,r) orbits): NONE (40 tasks, 2300561 nodes, 3.5 s)
+  [PASS] N0 has no 19-clique, so no 20-clique; level 2 (Stab(0) orbits): NONE (4 tasks, 53480427 nodes, 71.3 s)
+ fact: planted positive: M0 has an independent 5-set (independent 6-set exists)  (|M0| = 319)
+  [PASS] planted positive: M0 has an independent 5-set (independent 6-set exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (19 tasks, 14 nodes, 0.1 s); witness [2, 28, 169, 323, 935] checked pair by pair
+  [PASS] planted positive: M0 has an independent 5-set (independent 6-set exists); level 2 (Stab(0) orbits): FOUND (7 tasks, 9 nodes, 0.1 s); witness [2, 55, 62, 451, 631] checked pair by pair
+  [PASS] planted positive: M0 has an independent 5-set (independent 6-set exists); level 1 (N0/M0, no further symmetry): FOUND (1 tasks, 4 nodes, 0.1 s); witness [158, 316, 474, 632, 790] checked pair by pair
+ fact: planted positive: N0 has an 18-clique (19-clique exists)  (|N0| = 628)
+  [PASS] planted positive: N0 has an 18-clique (19-clique exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (40 tasks, 469429 nodes, 1.1 s); witness [1, 4, 335, 406, 460, 464, 486, 498, 544, 624, 640, 760, 786, 827, 841, 864, 874, 878] checked pair by pair
+  [PASS] planted positive: N0 has an 18-clique (19-clique exists); level 2 (Stab(0) orbits): FOUND (4 tasks, 3823717 nodes, 4.4 s); witness [1, 6, 17, 39, 147, 152, 157, 182, 213, 225, 289, 359, 366, 368, 636, 663, 678, 679] checked pair by pair
+== R(9,17) >= 1561: X(311,5,{0,1,3}), g = 17
+  1560 vertices, symmetric, zero diagonal, regular of degree [933], 727740 edges
+  3 generators: each is a permutation that maps the adjacency matrix to itself (checked)
+  orbit of vertex 0 under the checked generators: all 1560 vertices, so vertex-transitive
+  Stab(0) has 19282 elements; n * |Stab(0)| = 30079920 = group order (q(q^2-1) for q = 311)
+ fact: M0 has no independent 8-set, so no independent 9-set  (|M0| = 626)
+  [PASS] M0 has no independent 8-set, so no independent 9-set; level 3 (Stab(0) and Stab(0,r) orbits): NONE (15 tasks, 594 nodes, 0.2 s)
+  [PASS] M0 has no independent 8-set, so no independent 9-set; level 2 (Stab(0) orbits): NONE (6 tasks, 20755 nodes, 1.1 s)
+  [PASS] M0 has no independent 8-set, so no independent 9-set; level 1 (N0/M0, no further symmetry): NONE (1 tasks, 2333584 nodes, 2.2 s)
+ fact: N0 has no 16-clique, so no 17-clique  (|N0| = 933)
+  [PASS] N0 has no 16-clique, so no 17-clique; level 3 (Stab(0) and Stab(0,r) orbits): NONE (18 tasks, 2065761 nodes, 3.1 s)
+  [PASS] N0 has no 16-clique, so no 17-clique; level 2 (Stab(0) orbits): NONE (3 tasks, 93308377 nodes, 78.5 s)
+ fact: planted positive: M0 has an independent 7-set (independent 8-set exists)  (|M0| = 626)
+  [PASS] planted positive: M0 has an independent 7-set (independent 8-set exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (15 tasks, 45 nodes, 0.4 s); witness [2, 4, 517, 549, 626, 646, 1400] checked pair by pair
+  [PASS] planted positive: M0 has an independent 7-set (independent 8-set exists); level 2 (Stab(0) orbits): FOUND (6 tasks, 10 nodes, 0.2 s); witness [2, 27, 30, 94, 166, 624, 935] checked pair by pair
+  [PASS] planted positive: M0 has an independent 7-set (independent 8-set exists); level 1 (N0/M0, no further symmetry): FOUND (1 tasks, 6 nodes, 0.6 s); witness [2, 4, 30, 52, 261, 935, 1559] checked pair by pair
+ fact: planted positive: N0 has a 15-clique (16-clique exists)  (|N0| = 933)
+  [PASS] planted positive: N0 has a 15-clique (16-clique exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (18 tasks, 77703 nodes, 0.5 s); witness [1, 6, 241, 246, 333, 338, 538, 577, 605, 898, 1047, 1279, 1350, 1393, 1529] checked pair by pair
+  [PASS] planted positive: N0 has a 15-clique (16-clique exists); level 2 (Stab(0) orbits): FOUND (3 tasks, 26135 nodes, 0.7 s); witness [1, 6, 57, 112, 120, 224, 236, 537, 597, 669, 748, 788, 932, 1387, 1458] checked pair by pair
+ALL CHECKS PASSED

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these graphs, please cite them as below."
+title: "Three Ramsey lower bounds from lifted cyclotomic graphs: R(5,13) >= 241, R(7,20) >= 949, R(9,17) >= 1561"
+version: "1.0"
+authors:
+  - family-names: Chrisbacher
+    given-names: Peter J.
+date-released: 2026-11-28
+license: CC-BY-4.0
+abstract: "Three vertex-transitive graphs X(q,e,S) (Mathon's 1987 cyclotomic covers of the complete graph with colour classes merged): 240 vertices with no K5 and no independent 13-set (R(5,13) >= 241, previous best 233), 948 vertices with no independent 7-set and no 20-clique (R(7,20) >= 949, previous best 933), and 1560 vertices with no independent 9-set and no 17-clique (R(9,17) >= 1561, previous best 1411, and the author's earlier 1413). The construction is classical; only the computation for these parameters is new. Each graph is checked by exact searches using vertex-transitivity, by three independent programs."
+keywords: [Ramsey numbers, lower bounds, graph construction, cyclotomic graphs]

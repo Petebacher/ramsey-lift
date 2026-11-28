@@ -1,0 +1,13 @@
+R(5,13) >= 241: X(79,3,{0}), g = 3: 240 vertices, degree [79], 9480 edges
+  sha256 shipped-format 254e5744caea88ffbc3dae8d45d01b4f43a087fa71af6eab98adf578cc94ddf9  R5_13_241.txt
+  sha256 compact-format 84078463b5cbf861c6f29076840d81eb0c4bf5a4ee81d43faa5dd37a410563b3  (header line n, rows without spaces)
+  rebuilt graph equals shipped file entry by entry: True
+R(7,20) >= 949: X(157,6,{0,1,2,4}), g = 5: 948 vertices, degree [628], 297672 edges
+  sha256 shipped-format 2f3a2567d6215408c4e97b869a35758550215deeb1de930015c0e0135e53714d  R7_20_949.txt
+  sha256 compact-format 4a58e2b34c5862725e73725f0be4e367665ca724f97e976f8a347c306d22661c  (header line n, rows without spaces)
+  rebuilt graph equals shipped file entry by entry: True
+R(9,17) >= 1561: X(311,5,{0,1,3}), g = 17: 1560 vertices, degree [933], 727740 edges
+  sha256 shipped-format 41ab3b9b4f9377ff99da6c9444a82a969ec0730fff99ef46c6e05a69be364c2a  R9_17_1561.txt
+  sha256 compact-format 9e4b718b96da9a50ef17d0d89134fcc4249cefe63df57de427e3a65fe55dd207  (header line n, rows without spaces)
+  rebuilt graph equals shipped file entry by entry: True
+BUILD PASSED
