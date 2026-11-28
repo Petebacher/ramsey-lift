@@ -1,7 +1,7 @@
 {
   "repo": "ramsey-lift",
   "title": "Three Ramsey lower bounds from lifted cyclotomic graphs: R(5,13) >= 241, R(7,20) >= 949, R(9,17) >= 1561",
-  "description": "<p>Three vertex-transitive graphs that raise the lower bounds for the Ramsey numbers R(5,13) to 241 (previous best public 233), R(7,20) to 949 (previous best public 933) and R(9,17) to 1561 (previous best public 1411, and the author's own earlier 1413). Each graph is a cyclotomic cover of a complete graph in the style of Mathon (1987) with colour classes merged. The construction is classical; only the computation for these parameters is new. Each graph has two exact checkers plus an independent review with its own code. As a corollary, R(9,14) &ge; 961 (published 929).</p>",
+  "description": "<p>Three vertex-transitive graphs that raise the lower bounds for the Ramsey numbers R(5,13) to 241 (previous best public 233), R(7,20) to 949 (previous best public 933) and R(9,17) to 1561 (previous best public 1411, and the author's own earlier 1413). Each graph is a cyclotomic cover of a complete graph in the style of Mathon (1987) with colour classes merged. The construction is classical; only the computation for these parameters is new. Each graph is checked by an exact search program included here (written by an independent review), run with and without symmetry reduction; two further exact checkers that are not included gave the same answers. As a corollary, R(9,14) &ge; 961 (929 in the Leaps in Bounds tracker).</p>",
   "version": "1.0",
   "creators": [{"name": "Chrisbacher, Peter J."}],
   "license": "cc-by-4.0",

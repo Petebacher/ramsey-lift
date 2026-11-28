@@ -1,0 +1,22 @@
+== R(7,20) >= 949: X(157,6,{0,1,2,4}), g = 5
+  948 vertices, symmetric, zero diagonal, regular of degree [628], 297672 edges
+  4 generators: each is a permutation that maps the adjacency matrix to itself (checked)
+  orbit of vertex 0 under the checked generators: all 948 vertices, so vertex-transitive
+  Stab(0) has 4082 elements; n * |Stab(0)| = 3869736 = group order (q(q^2-1) for q = 157)
+ fact: M0 has no independent 6-set, so no independent 7-set  (|M0| = 319)
+  [PASS] M0 has no independent 6-set, so no independent 7-set; level 3 (Stab(0) and Stab(0,r) orbits): NONE (19 tasks, 78 nodes, 0.0 s)
+  [PASS] M0 has no independent 6-set, so no independent 7-set; level 2 (Stab(0) orbits): NONE (7 tasks, 813 nodes, 0.0 s)
+  [PASS] M0 has no independent 6-set, so no independent 7-set; level 1 (N0/M0, no further symmetry): NONE (1 tasks, 48935 nodes, 0.0 s)
+ fact: N0 has no 19-clique, so no 20-clique  (|N0| = 628)
+  [PASS] N0 has no 19-clique, so no 20-clique; level 3 (Stab(0) and Stab(0,r) orbits): NONE (40 tasks, 2300561 nodes, 0.8 s)
+  [PASS] N0 has no 19-clique, so no 20-clique; level 2 (Stab(0) orbits): NONE (4 tasks, 53480427 nodes, 13.0 s)
+  [PASS] N0 has no 19-clique, so no 20-clique; level 1 (N0/M0, no further symmetry): NONE (1 tasks, 2733480420 nodes, 834.8 s)
+ fact: planted positive: M0 has an independent 5-set (independent 6-set exists)  (|M0| = 319)
+  [PASS] planted positive: M0 has an independent 5-set (independent 6-set exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (19 tasks, 14 nodes, 0.0 s); witness [2, 28, 169, 323, 935] checked pair by pair
+  [PASS] planted positive: M0 has an independent 5-set (independent 6-set exists); level 2 (Stab(0) orbits): FOUND (7 tasks, 9 nodes, 0.0 s); witness [2, 55, 62, 451, 631] checked pair by pair
+  [PASS] planted positive: M0 has an independent 5-set (independent 6-set exists); level 1 (N0/M0, no further symmetry): FOUND (1 tasks, 4 nodes, 0.0 s); witness [158, 316, 474, 632, 790] checked pair by pair
+ fact: planted positive: N0 has an 18-clique (19-clique exists)  (|N0| = 628)
+  [PASS] planted positive: N0 has an 18-clique (19-clique exists); level 3 (Stab(0) and Stab(0,r) orbits): FOUND (40 tasks, 436441 nodes, 0.2 s); witness [1, 4, 137, 208, 241, 256, 266, 359, 406, 434, 462, 464, 569, 570, 635, 645, 661, 882] checked pair by pair
+  [PASS] planted positive: N0 has an 18-clique (19-clique exists); level 2 (Stab(0) orbits): FOUND (4 tasks, 3824346 nodes, 1.0 s); witness [1, 6, 17, 39, 147, 152, 157, 182, 213, 225, 289, 359, 366, 368, 636, 663, 678, 679] checked pair by pair
+  [PASS] planted positive: N0 has an 18-clique (19-clique exists); level 1 (N0/M0, no further symmetry): FOUND (1 tasks, 9831 nodes, 0.0 s); witness [1, 4, 119, 123, 144, 157, 186, 223, 232, 249, 295, 384, 388, 392, 424, 425, 673, 744] checked pair by pair
+ALL CHECKS PASSED

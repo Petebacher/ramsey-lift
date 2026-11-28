@@ -25,7 +25,7 @@ The driver is adapted from check.py of the independent review (own code, FABLE_R
 review's search program, unchanged.
 
 usage: python3 verify_lift.py [--full] [--threads N] [R5_13_241 R7_20_949 R9_17_1561 ...]
-  --full  also runs level 1 on N0 for the two big graphs (4 to 45 minutes at 4 threads; the default skips it).
+  --full  also runs level 1 on N0 for the two big graphs (about 15 and 45 minutes at 4 threads; the default skips it).
 """
 import os
 import subprocess
