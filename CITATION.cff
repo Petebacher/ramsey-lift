@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use these graphs, please cite them as below."
-title: "Three Ramsey lower bounds from lifted cyclotomic graphs: R(5,13) >= 241, R(7,20) >= 949, R(9,17) >= 1561"
+title: "R(9,17) >= 1561 from a lifted cyclotomic graph, with two further graphs: R(5,13) >= 241 (published first by C. J. Beisel) and R(7,20) >= 949 (superseded, not claimed)"
 version: "1.0"
 authors:
   - family-names: Chrisbacher
     given-names: Peter J.
-date-released: 2026-11-28
+date-released: 2026-12-17
 license: CC-BY-4.0
-abstract: "Three vertex-transitive graphs X(q,e,S) (Mathon's 1987 cyclotomic covers of the complete graph with colour classes merged): 240 vertices with no K5 and no independent 13-set (R(5,13) >= 241, previous best 233), 948 vertices with no independent 7-set and no 20-clique (R(7,20) >= 949, previous best 933), and 1560 vertices with no independent 9-set and no 17-clique (R(9,17) >= 1561, previous best 1411, and the author's earlier 1413). The construction is classical; only the computation for these parameters is new. Each graph is checked by exact searches using vertex-transitivity, with the search program, its self test and the logs included; two further programs that are not included gave the same answers."
-keywords: [Ramsey numbers, lower bounds, graph construction, cyclotomic graphs]
+abstract: "Three vertex-transitive graphs X(q,e,S) (Mathon's 1987 cyclotomic covers of the complete graph with color classes merged). Only one bound is claimed as new: 1560 vertices with no independent 9-set and no 17-clique, so R(9,17) >= 1561 (best other values 1411, Xu, Xie and Radziszowski 2004, and the author's earlier 1413). The 240-vertex graph with no K5 and no independent 13-set gives R(5,13) >= 241, a bound published first by C. J. Beisel (Ramsey Graph Repository, 1 December 2026); it is included as an independent confirmation. The 948-vertex graph gives R(7,20) >= 949, which is superseded by 1009 (jamesal1/ramsey_records, 6 December 2026) and is not claimed. The construction is classical; only the computation for these parameters is new. Each graph is checked by exact searches using vertex-transitivity, with the search program, its self test and the logs included; two further programs that are not included gave the same answers. The work was done with AI coding agents and has not been refereed."
+keywords: [Ramsey numbers, lower bounds, graph construction, cyclotomic graphs, "R(9,17)"]

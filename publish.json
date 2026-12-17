@@ -1,11 +1,22 @@
 {
   "repo": "ramsey-lift",
-  "title": "Three Ramsey lower bounds from lifted cyclotomic graphs: R(5,13) >= 241, R(7,20) >= 949, R(9,17) >= 1561",
-  "description": "<p>Three vertex-transitive graphs that raise the lower bounds for the Ramsey numbers R(5,13) to 241 (previous best public 233), R(7,20) to 949 (previous best public 933) and R(9,17) to 1561 (previous best public 1411, and the author's own earlier 1413). Each graph is a cyclotomic cover of a complete graph in the style of Mathon (1987) with colour classes merged. The construction is classical; only the computation for these parameters is new. Each graph is checked by an exact search program included here (written by an independent review), run with and without symmetry reduction; two further exact checkers that are not included gave the same answers. As a corollary, R(9,14) &ge; 961 (929 in the Leaps in Bounds tracker).</p>",
+  "title": "R(9,17) >= 1561 from a lifted cyclotomic graph, with two further graphs: R(5,13) >= 241 (published first by C. J. Beisel) and R(7,20) >= 949 (superseded, not claimed)",
+  "description": "<p>A vertex-transitive graph on 1560 vertices with no independent set of 9 vertices and no clique of 17 vertices, so R(9,17) &ge; 1561. The best other values we could find on 17 December 2026 are 1411 (Xu, Xie and Radziszowski, 2004) and the author's own earlier 1413. The graph is a cyclotomic cover of a complete graph in the style of Mathon (1987) with color classes merged. The construction is classical; only the computation for these parameters is new.</p><p>Two further graphs from the same family are included as evidence and are not claimed as records. A 240-vertex graph gives R(5,13) &ge; 241, a bound published first by C. J. Beisel (Ramsey Graph Repository, 1 December 2026); ours is a slightly different graph and an independent confirmation. A 948-vertex graph gives R(7,20) &ge; 949, which is superseded by 1009 (jamesal1/ramsey_records, 6 December 2026).</p><p>Each graph is checked by an exact search program included here (written by an independent AI review), run with and without symmetry reduction; two further exact checkers that are not included gave the same answers. The work was done with AI coding agents and has not been refereed.</p>",
   "version": "1.0",
-  "creators": [{"name": "Chrisbacher, Peter J."}],
+  "publication_date": "2026-12-17",
+  "creators": [
+    {
+      "name": "Chrisbacher, Peter J."
+    }
+  ],
   "license": "cc-by-4.0",
   "upload_type": "dataset",
-  "keywords": ["Ramsey numbers", "lower bounds", "R(5,13)", "R(7,20)", "R(9,17)", "cyclotomic graphs"],
-  "release_notes": "R(5,13) >= 241, R(7,20) >= 949, R(9,17) >= 1561 from X(q,e,S) graphs. Includes the three graphs, a standard-library builder, generators checked by the verifier, an exact search program and reproduce.sh. R(9,17) >= 1561 supersedes the earlier 1413 (doi 10.5281/zenodo.24510951)."
+  "keywords": [
+    "Ramsey numbers",
+    "lower bounds",
+    "R(9,17)",
+    "R(5,13)",
+    "cyclotomic graphs"
+  ],
+  "release_notes": "First public release. R(9,17) >= 1561 from the graph X(311,5,{0,1,3}); it supersedes the author's earlier 1413 (doi 10.5281/zenodo.24510951). Also included, not claimed as records: a graph for R(5,13) >= 241 (published first by C. J. Beisel) and a graph for R(7,20) >= 949 (superseded by 1009). Includes the three graphs, a standard-library builder, generators checked by the verifier, an exact search program and reproduce.sh."
 }
